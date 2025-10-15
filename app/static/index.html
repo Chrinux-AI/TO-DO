@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindTrack - Your Personal Productivity Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="app-header">
+            <div class="container">
+                <h1>MindTrack</h1>
+                <nav>
+                    <button id="theme-toggle">🌓</button>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+            <div class="dashboard">
+                <div class="sidebar">
+                    <div class="date-display">
+                        <h2 id="current-date">Loading...</h2>
+                        <p id="day-progress">0% Complete</p>
+                    </div>
+                    <nav class="main-nav">
+                        <ul>
+                            <li class="active" data-view="today">Today</li>
+                            <li data-view="week">This Week</li>
+                            <li data-view="month">This Month</li>
+                            <li data-view="reflections">Reflections</li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="main-content">
+                    <div id="today-view" class="view active">
+                        <div class="task-list-container">
+                            <h2>Today's Tasks</h2>
+                            <div class="task-list" id="task-list">
+                                <!-- Tasks will be loaded here -->
+                            </div>
+                            <div class="add-task">
+                                <input type="text" id="new-task-input" placeholder="Add a new task...">
+                                <button id="add-task-btn">+</button>
+                            </div>
+                        </div>
+
+                        <div class="reflection-panel">
+                            <h2>Daily Reflection</h2>
+                            <div class="reflection-prompt" id="reflection-prompt">
+                                What's one thing you learned today?
+                            </div>
+                            <textarea 
+                                id="reflection-text" 
+                                placeholder="Write your thoughts here... (autosaves)"
+                                rows="6"></textarea>
+                            <div class="reflection-actions">
+                                <span id="save-status" class="save-status">All changes saved</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="week-view" class="view">
+                        <h2>This Week</h2>
+                        <div class="week-overview" id="week-overview">
+                            <!-- Week view will be loaded here -->
+                            <p>Weekly overview coming soon...</p>
+                        </div>
+                    </div>
+
+                    <div id="month-view" class="view">
+                        <h2>This Month</h2>
+                        <div class="month-calendar" id="month-calendar">
+                            <!-- Month view will be loaded here -->
+                            <p>Monthly calendar coming soon...</p>
+                        </div>
+                    </div>
+
+                    <div id="reflections-view" class="view">
+                        <h2>Your Reflections</h2>
+                        <div class="reflections-list" id="reflections-list">
+                            <!-- Reflections will be loaded here -->
+                            <p>Your reflections will appear here...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
